@@ -1,0 +1,7 @@
+{
+  "name": "Lukmoore Shoes | Luxury Handmade Footwear",
+  "description": "A high-end, minimalist e-commerce platform for handcrafted Nigerian leather footwear, featuring bespoke consultations, worldwide delivery, and premium craftsmanship storytelling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
